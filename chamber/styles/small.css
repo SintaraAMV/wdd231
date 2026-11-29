@@ -1,4 +1,4 @@
-/* ========== BASE STYLES ========== */
+
 * { box-sizing: border-box; }
 body {
   margin: 0;
@@ -8,7 +8,7 @@ body {
   line-height: 1.6;
 }
 
-/* Header */
+
 header {
   background-color: #102a43;
   color: #fff;
@@ -27,7 +27,7 @@ header {
 }
 .chamber-name { font-weight: 600; }
 
-/* Navigation */
+
 #menu-button {
   background: none;
   border: none;
@@ -46,11 +46,11 @@ header {
 }
 #main-nav a.active, #main-nav a:hover { color: #e9c46a; }
 
-/* Main */
+
 main { padding: 1.5rem; max-width: 1200px; margin: 0 auto; }
 h1, h2, h3 { color: #102a43; }
 
-/* Footer */
+
 footer {
   background-color: #102a43;
   color: #fff;
@@ -60,7 +60,7 @@ footer {
 }
 footer p { margin: 0.25rem 0; }
 
-/* ========== HERO SECTION ========== */
+
 .hero {
   position: relative;
   width: 100%;
@@ -118,7 +118,7 @@ footer p { margin: 0.25rem 0; }
 }
 .cta-button:hover { background-color: #f4d58d; }
 
-/* Events */
+
 .events { margin: 2rem 0; }
 .event-cards { display: grid; gap: 1rem; }
 .event-card {
@@ -128,11 +128,11 @@ footer p { margin: 0.25rem 0; }
   border-left: 4px solid #e9c46a;
 }
 
-/* Weather */
+
 .weather { margin: 2rem 0; }
 .forecast { margin-top: 1rem; }
 
-/* Spotlight */
+
 .spotlight { margin: 2rem 0; }
 .spotlight-grid { display: grid; gap: 1rem; }
 .spotlight-card {
@@ -144,7 +144,7 @@ footer p { margin: 0.25rem 0; }
 }
 .spotlight-card img { max-width: 150px; height: auto; margin-bottom: 0.5rem; }
 
-/* Directory */
+
 .view-toggle { margin-bottom: 1rem; }
 .toggle-btn {
   padding: 0.5rem 1rem;
