@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.5;
+}
+
+header {
+  background: #1a3a5c;
+  color: white;
+  padding: 15px 20px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-name {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+#menu-button {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: none;
+}
+
+nav.show ul {
+  display: block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 8px 0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+  background: white;
+}
+
+h1, h2 {
+  color: #1a3a5c;
+}
+
+.resource-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr;
+}
+
+.resource-card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.resource-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+}
+
+.resource-card button {
+  background: #1a3a5c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+footer {
+  background: #1a3a5c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input, form select, form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: #1a3a5c;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+@media (min-width: 700px) {
+  #menu-button {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    gap: 15px;
+    margin: 0;
+  }
+  nav a {
+    padding: 5px 10px;
+  }
+  .resource-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .resource-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

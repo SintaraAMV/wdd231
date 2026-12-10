@@ -1,0 +1,18 @@
+[
+  {"name": "MDN Web Docs", "category": "Documentation", "url": "https://developer.mozilla.org", "description": "Official documentation for HTML, CSS, and JavaScript."},
+  {"name": "CSS-Tricks", "category": "Learning", "url": "https://css-tricks.com", "description": "Articles and guides about CSS techniques."},
+  {"name": "JavaScript.info", "category": "Learning", "url": "https://javascript.info", "description": "Modern JavaScript tutorial from basics to advanced."},
+  {"name": "Can I Use", "category": "Tools", "url": "https://caniuse.com", "description": "Browser support tables for web features."},
+  {"name": "VS Code", "category": "Tools", "url": "https://code.visualstudio.com", "description": "Popular code editor for web development."},
+  {"name": "GitHub", "category": "Tools", "url": "https://github.com", "description": "Platform for hosting and collaborating on code."},
+  {"name": "WebAIM", "category": "Accessibility", "url": "https://webaim.org", "description": "Resources and tools for web accessibility."},
+  {"name": "Google Fonts", "category": "Design", "url": "https://fonts.google.com", "description": "Free web fonts for use in projects."},
+  {"name": "Flexbox Froggy", "category": "Learning", "url": "https://flexboxfroggy.com", "description": "Game to learn CSS Flexbox."},
+  {"name": "Grid Garden", "category": "Learning", "url": "https://cssgridgarden.com", "description": "Game to practice CSS Grid."},
+  {"name": "Lighthouse", "category": "Tools", "url": "https://developer.chrome.com/docs/lighthouse", "description": "Tool to audit performance, accessibility, and SEO."},
+  {"name": "WAVE", "category": "Accessibility", "url": "https://wave.webaim.org", "description": "Web accessibility evaluation tool."},
+  {"name": "JSONPlaceholder", "category": "Tools", "url": "https://jsonplaceholder.typicode.com", "description": "Fake REST API for testing."},
+  {"name": "Unsplash", "category": "Design", "url": "https://unsplash.com", "description": "Free high-quality images for projects."},
+  {"name": "CodePen", "category": "Learning", "url": "https://codepen.io", "description": "Online editor to experiment with HTML, CSS, and JS."},
+  {"name": "DevDocs", "category": "Documentation", "url": "https://devdocs.io", "description": "Combines multiple API documentations in one place."}
+]

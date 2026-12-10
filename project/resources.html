@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | DevResources</title>
+  <meta name="description" content="Browse web development resources by category.">
+  <meta name="author" content="Omar Lizandro Meza Ramirez">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="icon" href="../chamber/images/favicon.ico">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <p class="site-name">DevResources</p>
+      <button id="menu-button" aria-label="Open navigation menu">☰</button>
+    </div>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html" class="active">Resources</a></li>
+        <li><a href="form.html">Submit Resource</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Web Development Resources</h1>
+    <p>Filter and explore tools and learning materials.</p>
+    <div id="resource-grid" class="resource-grid"></div>
+  </main>
+
+  <dialog id="resource-modal">
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+    <p id="modal-category"></p>
+    <p><a id="modal-url" href="" target="_blank">Visit site</a></p>
+    <button id="close-modal">Close</button>
+  </dialog>
+
+  <footer>
+    <p>Omar Lizandro Meza Ramirez | WDD 231</p>
+  </footer>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
